@@ -1,0 +1,224 @@
+/* Main container với gradient background */
+.main-container {
+   -fx-background-color: white;
+}
+
+
+/* Content box */
+.content-box {
+   -fx-background-color: white;
+   -fx-background-radius: 10;
+   -fx-border-radius: 10;
+   -fx-padding: 20;
+   -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 10, 0, 0, 0);
+}
+
+
+/* Main title */
+.main-title {
+   -fx-font-size: 22px;
+   -fx-font-weight: bold;
+   -fx-text-fill: #2b5797;
+   -fx-padding: 10 0 20 0;
+}
+
+
+/* Search box */
+.search-box {
+   -fx-padding: 10 0;
+}
+
+
+.search-field {
+   -fx-background-radius: 5;
+   -fx-border-radius: 5;
+   -fx-border-color: #667eea;
+   -fx-padding: 8;
+   -fx-font-size: 16px;
+}
+
+
+.search-button {
+   -fx-background-color: #667eea;
+   -fx-text-fill: white;
+   -fx-font-size: 16px;
+   -fx-font-weight: bold;
+   -fx-background-radius: 5px;
+   -fx-padding: 12px;
+   -fx-cursor: hand;
+}
+
+
+.search-button:hover {
+   -fx-background-color: #5a6fd8;
+   -fx-scale-x: 1.02;
+   -fx-scale-y: 1.02;
+}
+
+
+.search-button:pressed {
+   -fx-background-color: #4a5bc0;
+}
+
+
+.refresh-button {
+   -fx-background-color: #667eea;
+   -fx-text-fill: white;
+   -fx-font-size: 16px;
+   -fx-font-weight: bold;
+   -fx-background-radius: 5px;
+   -fx-padding: 12px;
+   -fx-cursor: hand;
+}
+
+
+.refresh-button:hover {
+   -fx-background-color: #5a6fd8;
+   -fx-scale-x: 1.02;
+   -fx-scale-y: 1.02;
+}
+
+
+.refresh-button {
+   -fx-background-color: #4a5bc0;
+}
+
+
+/* Separator */
+.separator {
+   -fx-background-color: #667eea;
+}
+
+
+/* Form container */
+.form-container {
+   -fx-padding: 15;
+   -fx-background-color: #f8f9fa;
+   -fx-background-radius: 8;
+   -fx-border-radius: 8;
+   -fx-border-color: #e9ecef;
+}
+
+
+.form-label {
+   -fx-font-weight: bold;
+   -fx-text-fill: #495057;
+}
+
+
+.form-field {
+   -fx-background-radius: 5;
+   -fx-border-radius: 5;
+   -fx-border-color: white;
+   -fx-padding: 8;
+}
+
+
+.form-combo {
+   -fx-background-radius: 5;
+   -fx-border-radius: 5;
+   -fx-border-color: white;
+}
+
+
+/* Button container */
+.button-container {
+   -fx-padding: 15 0;
+}
+
+
+.add-button {
+   -fx-background-color: #28a745;
+   -fx-font-weight: bold;
+   -fx-text-fill: white;
+   -fx-background-radius: 5;
+   -fx-border-radius: 5;
+   -fx-padding: 10 20;
+}
+
+
+.add-button:hover {
+   -fx-background-color: #218838;
+}
+
+
+.update-button {
+   -fx-background-color: #007bff;
+   -fx-font-weight: bold;
+   -fx-text-fill: white;
+   -fx-background-radius: 5;
+   -fx-border-radius: 5;
+   -fx-padding: 10 20;
+}
+
+
+.update-button:hover {
+   -fx-background-color: #0069d9;
+}
+
+
+.delete-button {
+   -fx-background-color: #dc3545;
+   -fx-text-fill: white;
+   -fx-font-weight: bold;
+   -fx-background-radius: 5;
+   -fx-border-radius: 5;
+   -fx-padding: 10 20;
+}
+
+
+.delete-button:hover {
+   -fx-background-color: #c82333;
+}
+
+
+.clear-button {
+   -fx-background-color: #6c757d;
+   -fx-font-weight: bold;
+   -fx-text-fill: white;
+   -fx-background-radius: 5;
+   -fx-border-radius: 5;
+   -fx-padding: 10 20;
+}
+
+
+.clear-button:hover {
+   -fx-background-color: #5a6268;
+}
+
+
+/* Data table */
+.data-table {
+   -fx-background-radius: 8;
+   -fx-border-radius: 8;
+   -fx-border-color: #dee2e6;
+}
+
+
+.table-column {
+   -fx-alignment: CENTER;
+}
+
+
+.data-table .column-header {
+   -fx-background-color: #4CAF50;
+   -fx-text-fill: white;
+   -fx-font-weight: bold;
+}
+
+
+.data-table .table-row-cell:even {
+   -fx-background-color: #f8f9fa;
+}
+
+
+.data-table .table-row-cell:odd {
+   -fx-background-color: white;
+}
+
+
+.data-table .table-row-cell:selected {
+   -fx-background-color: #667eea;
+   -fx-text-fill: white;
+}
+
